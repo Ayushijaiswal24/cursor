@@ -1,0 +1,2 @@
+# cursor
+HI , I MA LEARNING VIBE CODING
